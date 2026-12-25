@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ljhfr76-coder.github.io/sitemap.xml
